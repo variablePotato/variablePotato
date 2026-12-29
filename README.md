@@ -37,3 +37,11 @@
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/variablePotato/variablePotato/output/github-contribution-grid-snake.svg">
   <img alt="Contribution Snake" src="https://raw.githubusercontent.com/variablePotato/variablePotato/output/github-contribution-grid-snake-dark.svg" width="100%">
 </picture>
+
+
+### Meshery & Layer5 Badges
+
+[![Meshery First Design](https://img.shields.io/badge/Meshery-First%20Design-00b39f?style=for-the-badge)](https://cloud.meshery.io/user/54648115-7e14-4c7c-97e1-3e0763f35b44?tab=badges&badge=first-design)
+
+[![Certified Meshery Contributor](https://img.shields.io/badge/Meshery-Certified%20Contributor-00b39f?style=for-the-badge)](https://cloud.meshery.io/user/54648115-7e14-4c7c-97e1-3e0763f35b44?tab=badges&badge=certified-meshery-contributor)
+
